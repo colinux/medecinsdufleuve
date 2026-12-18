@@ -10,6 +10,44 @@ classes:
   - headings-colored
   - wide
 
+gallery-missions-73-74:
+- url: assets/images/missions/mission-73-74_01.jpg
+  image_path: assets/images/missions/mission-73-74_01.thumb.jpg
+  alt: "L'équipe de Médecins du Fleuve devant l'entrée de ses locaux, au Parc national du Delta du Saloum"
+  title: "L'équipe dans le Delta du Saloum"
+  style: "grid-column: span 2"
+- url: assets/images/missions/mission-73-74_02.jpg
+  image_path: assets/images/missions/mission-73-74_02.thumb.jpg
+  alt: "Trois bénévoles de Médecins du Fleuve et le piroguier à bord de la pirogue, le long de la mangrove"
+  title: "Trajet en pirogue"
+  style: "grid-row: span 2"
+- url: assets/images/missions/mission-73-74_03.jpg
+  image_path: assets/images/missions/mission-73-74_03.thumb.jpg
+  alt: "Des patientes attendent leur consultation à l'ombre d'un abri en paille"
+  title: "L'attente avant la consultation"
+- url: assets/images/missions/mission-73-74_04.jpg
+  image_path: assets/images/missions/mission-73-74_04.thumb.jpg
+  alt: "Un médecin ausculte une patiente dans une salle de classe"
+  title: "Consultation dans une salle de classe"
+- url: assets/images/missions/mission-73-74_05.jpg
+  image_path: assets/images/missions/mission-73-74_05.thumb.jpg
+  alt: "Une bénévole de Médecins du Fleuve en consultation avec une famille"
+  title: "Consultation médicale"
+- url: assets/images/missions/mission-73-74_06.jpg
+  image_path: assets/images/missions/mission-73-74_06.thumb.jpg
+  alt: "Deux membres de l'équipe à la pharmacie, entourés des malles de médicaments"
+  title: "La pharmacie de la mission"
+
+gallery-actu-202611-fauteuil-yali:
+- url: assets/images/missions/actu-202611-fauteuil-yali-1.jpg
+  image_path: assets/images/missions/actu-202611-fauteuil-yali-1.thumb.jpg
+  alt: "Yali dans son nouveau fauteuil roulant, un enfant à ses côtés"
+  title: "Yali dans son nouveau fauteuil roulant"
+- url: assets/images/missions/actu-202611-fauteuil-yali-2.jpg
+  image_path: assets/images/missions/actu-202611-fauteuil-yali-2.thumb.jpg
+  alt: "Un soignant refait le pansement au pied de Yali"
+  title: "Les soins de Yali"
+
 gallery-actu-202608-20-ans:
 - url: assets/images/missions/actu-202608-20-ans-1.jpg
   image_path: assets/images/missions/actu-202608-20-ans-1.thumb.jpg
@@ -802,6 +840,16 @@ gallery-mission-25:
 ---
 
 # Missions & actualités
+
+## 10 décembre 2026. Missions 73 et 74
+
+Durant tout le mois de novembre, sous une chaleur moite, deux missions de MÉDECINS DU FLEUVE ont assuré près de 1100 consultations. Un soutien financier a été apporté à 24 malades pour permettre leur hospitalisation, intervention chirurgicale ou bilan médical. Six missions sont en préparation pour 2027.
+
+{% include gallery id="gallery-missions-73-74" layout="half" %}
+
+## Novembre 2026. Un nouveau fauteuil roulant pour Yali
+
+{% include gallery id="gallery-actu-202611-fauteuil-yali" layout="half" %}
 
 ## Août 2026. Médecins du Fleuve a 20 ans
 
