@@ -14,6 +14,9 @@ gem 'minimal-mistakes-jekyll', '~> 4'
 
 gem 'jekyll-include-cache'
 
+# Required by liquid 4, no longer a default gem since Ruby 3.4
+gem 'bigdecimal'
+
 # If you want to use GitHub Pages, remove the "gem "jekyll"" above and
 # uncomment the line below. To upgrade, run `bundle update github-pages`.
 # gem "github-pages", group: :jekyll_plugins

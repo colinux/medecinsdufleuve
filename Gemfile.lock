@@ -160,9 +160,11 @@ PLATFORMS
   arm64-darwin-23
   arm64-darwin-24
   arm64-darwin-25
+  arm64-darwin-27
   x86_64-linux
 
 DEPENDENCIES
+  bigdecimal
   jekyll (~> 4.3)
   jekyll-data
   jekyll-feed (~> 0.12)
